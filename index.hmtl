@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang=“pt-br”>
+<head>
+    <meta charset=“UTF-8”>
+    <title>Meu primeiro site</title>
+
+    <style>
+        button {
+            cursor: pointer;
+            border-radius: 10px;
+            padding: 10px 20px;
+        }
+
+        button:hover {
+            background: #0ea5e9;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Meu primeiro site</h1>
+    <p>Feito por mim com HTML + CSS + JS</p>
+
+    <button onclick=“clicou()”>Clique aqui</button>
+
+    <script>
+        function clicou() {
+            alert(“Parabéns! Seu site está funcionando 😎”);
+        }
+    </script>
+</body>
+</html>
+        
